@@ -1,0 +1,4 @@
+interface:
+  display_name: "Local Companion Setup"
+  short_description: "Design the daemon or worker behind safe remote Codex control"
+  default_prompt: "Help me design the local companion or daemon behind a remote Codex workflow, including approvals, execution boundaries, audit logs, and runtime supervision."
